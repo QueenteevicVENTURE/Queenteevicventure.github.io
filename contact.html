@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact — Queenteevic Venture</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="logo" href="index.html"><img src="logo.svg" alt="Queenteevic logo"><span>Queenteevic Venture</span></a>
+      <nav class="navlinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section style="padding:24px 0;display:grid;grid-template-columns:1fr 1fr;gap:20px">
+      <div class="card">
+        <h2>Contact Us</h2>
+        <p class="small">Call or WhatsApp: <strong>09079277967</strong><br>Email: <strong>adekanmbitemitope1@gmail.com</strong></p>
+        <form id="contactForm" class="card" style="margin-top:12px">
+          <div class="row">
+            <div class="col"><label>Name</label><input id="name" name="name" required></div>
+            <div class="col"><label>Email</label><input id="email" name="email" type="email" required></div>
+          </div>
+          <div style="margin-top:10px"><label>Phone</label><input id="phone" name="phone"></div>
+          <div style="margin-top:10px"><label>Message</label><textarea id="message" name="message" required></textarea></div>
+          <p style="margin-top:12px"><button type="submit" class="btn">Send Message</button></p>
+        </form>
+      </div>
+
+      <div class="card">
+        <h3>Visit us</h3>
+        <p class="small"><strong>Address:</strong><br>40, Ayooluwa Street, off Adegite Estate, Asese, Ogun State</p>
+        <iframe class="map-frame" src="https://www.google.com/maps?q=40%20Ayooluwa%20Street%20off%20Adegite%20Estate%20Asese%20Ogun%20State&output=embed" loading="lazy"></iframe>
+      </div>
+    </section>
+    <p class="small" style="text-align:center">We respect your privacy — all personal data is handled securely for registration purposes only.</p>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>
+          <strong>Queenteevic Venture</strong><br>
+          40, Ayooluwa Street, off Adegite Estate, Asese, Ogun State<br>
+          09079277967 • adekanmbitemitope1@gmail.com
+        </div>
+        <div style="text-align:right">© 2025 Queenteevic Venture</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

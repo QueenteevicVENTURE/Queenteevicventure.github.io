@@ -1,0 +1,35 @@
+
+/* styles.css - Dove grey & white theme */
+:root{
+  --dove:#d6d6d6;
+  --white:#ffffff;
+  --text:#333333;
+  --accent:#bfbfc0;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; color:var(--text); background:var(--white); line-height:1.6;}
+.container{max-width:1100px;margin:0 auto;padding:30px;}
+.header{background:linear-gradient(180deg,var(--white),var(--dove));padding:18px 0;border-bottom:1px solid var(--accent);}
+.nav{display:flex;align-items:center;justify-content:space-between;}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--text);font-weight:700;}
+.logo img{height:48px;width:48px;border-radius:8px;background:var(--dove);padding:6px}
+.navlinks a{margin-left:18px;text-decoration:none;color:var(--text);font-weight:600}
+.hero{display:flex;gap:40px;align-items:center;padding:60px 0}
+.hero .col{flex:1}
+.btn{display:inline-block;padding:12px 18px;border-radius:8px;background:var(--text);color:var(--white);text-decoration:none;font-weight:700}
+.card{background:var(--white);border:1px solid var(--accent);padding:20px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,0.03)}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+footer{background:var(--dove);padding:24px;margin-top:40px;border-top:1px solid var(--accent)}
+
+/* responsive */
+@media (max-width:800px){
+  .hero{flex-direction:column;text-align:center}
+  .nav{flex-direction:column;gap:12px}
+  .navlinks{display:flex;flex-wrap:wrap;justify-content:center}
+}
+form .row{display:flex;gap:10px}
+form .row .col{flex:1}
+input, textarea{width:100%;padding:10px;border:1px solid var(--accent);border-radius:6px}
+textarea{min-height:120px;resize:vertical}
+.small{font-size:14px;color:#555;margin-top:8px}
+.map-frame{width:100%;height:320px;border:0;border-radius:8px}
